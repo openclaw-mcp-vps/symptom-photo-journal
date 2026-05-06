@@ -1,0 +1,20 @@
+import type { Metadata } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "Symptom Photo Journal – Track Medical Symptoms with Timestamped Photos",
+  description: "Photograph skin conditions, wounds, or symptoms with timestamps and notes for doctor visits. Secure, private, and organized."
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <head>
+        <script defer src="https://umami.microtool.dev/script.js" data-website-id="2ac070c1-8094-430b-bf49-859503fe73b8"></script>
+      </head>
+      <body className="bg-[#0d1117] text-[#c9d1d9] min-h-screen">
+        {children}
+      </body>
+    </html>
+  );
+}
